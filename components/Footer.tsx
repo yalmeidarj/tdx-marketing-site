@@ -39,7 +39,7 @@ export default async function Footer() {
                         <span>
                             <Link
                                 target="_blank"
-                                href="https://yalmeida.vercel.app/" className="text-[#6BD8DA] hover:underline">
+                                href="https://yalmeida.world" className="text-[#6BD8DA] hover:underline">
                                 {t('developer.name')}
                         </Link>
                         </span>
